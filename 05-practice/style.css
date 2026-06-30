@@ -1,0 +1,87 @@
+/* ============================================================
+   05 — PRACTICE TASK  (student fills in the TODOs)
+   The base styles below are done for you. Complete each /* TODO */.
+   ============================================================ */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hint { color: #b45309; margin-bottom: 16px; }
+
+section {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+section h2 {
+  border-bottom: 3px solid #3b82f6;
+  padding-bottom: 6px;
+  margin-bottom: 14px;
+}
+
+
+/* ===== PART 1 — BASIC CSS ===== */
+.card {
+  /* TODO 1: white background, 20px padding, 10px border-radius */
+}
+
+.title {
+  /* TODO 2: center the text and give it a color */
+}
+
+.btn {
+  /* TODO 3: background color, white text, padding 10px 18px,
+     no border, rounded corners, cursor: pointer */
+}
+
+.btn:hover {
+  /* TODO 3b: change the background color on hover */
+}
+
+
+/* ===== PART 2 — FLEXBOX ===== */
+.flex-row {
+  /* TODO 4: display: flex */
+  /* TODO 5: justify-content: center; align-items: center */
+  /* TODO 6: gap between boxes */
+  min-height: 120px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.flex-box {
+  background: #3b82f6;
+  color: #fff;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  border-radius: 8px;
+}
+
+
+/* ===== PART 3 — RESPONSIVE (challenge) ===== */
+@media (max-width: 600px) {
+  /* TODO 7: make .flex-row stack vertically (flex-direction: column) */
+}

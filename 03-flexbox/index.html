@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>03 — Flexbox</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a class="back" href="../index.html">← Back to lessons</a>
+  <h1 class="lesson-title">03 — Flexbox</h1>
+
+  <!-- ============================================================
+       TOPIC 1 — display: flex (boxes in a row)
+  ============================================================ -->
+  <section>
+    <h2>1. display: flex</h2>
+    <p>Adding <strong>display: flex</strong> to a container puts its children in a row.</p>
+    <div class="flex-row">
+      <div class="box">1</div>
+      <div class="box">2</div>
+      <div class="box">3</div>
+      <div class="box">4</div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TOPIC 2 — justify-content (spacing on the main axis)
+  ============================================================ -->
+  <section>
+    <h2>2. justify-content</h2>
+
+    <p class="label">center</p>
+    <div class="flex-row center">
+      <div class="box small">A</div>
+      <div class="box small">B</div>
+      <div class="box small">C</div>
+    </div>
+
+    <p class="label">space-between</p>
+    <div class="flex-row between">
+      <div class="box small">A</div>
+      <div class="box small">B</div>
+      <div class="box small">C</div>
+    </div>
+
+    <p class="label">space-around</p>
+    <div class="flex-row around">
+      <div class="box small">A</div>
+      <div class="box small">B</div>
+      <div class="box small">C</div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TOPIC 3 — align-items (cross axis) + equal cards
+  ============================================================ -->
+  <section>
+    <h2>3. Cards with flex: 1</h2>
+    <div class="card-row">
+      <div class="card">
+        <h3>Card A</h3>
+        <p>Each card uses flex: 1 to share the width equally.</p>
+      </div>
+      <div class="card">
+        <h3>Card B</h3>
+        <p>align-items keeps them lined up on the cross axis.</p>
+      </div>
+      <div class="card">
+        <h3>Card C</h3>
+        <p>This one has more text to show equal heights in a flex row.</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

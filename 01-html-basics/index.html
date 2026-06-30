@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>01 — HTML Basics</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a class="back" href="../index.html">← Back to lessons</a>
+  <h1 class="lesson-title">01 — HTML Basics</h1>
+
+  <!-- ============================================================
+       TOPIC 1 — Text elements: headings, paragraph, span
+  ============================================================ -->
+  <section>
+    <h2>1. Text Elements</h2>
+    <h1>Heading 1 (biggest)</h1>
+    <h6>Heading 6 (smallest)</h6>
+    <p>
+      A paragraph holds normal text. Lorem ipsum dolor sit amet consectetur
+      adipisicing elit. Ducimus magnam laborum sed nostrum beatae.
+    </p>
+    <span>A span is inline text (stays on the same line).</span>
+  </section>
+
+  <!-- ============================================================
+       TOPIC 2 — Links
+  ============================================================ -->
+  <section>
+    <h2>2. Links</h2>
+    <a href="https://www.netflix.com/in/">Click here to go to netflix.com</a>
+  </section>
+
+  <!-- ============================================================
+       TOPIC 3 — Lists
+  ============================================================ -->
+  <section>
+    <h2>3. Lists</h2>
+
+    <h3>Ordered list (numbered)</h3>
+    <ol>
+      <li>Apple</li>
+      <li>Banana</li>
+      <li>Cherry</li>
+    </ol>
+
+    <h3>Unordered list (bullets)</h3>
+    <ul>
+      <li>Netflix</li>
+      <li>Prime</li>
+      <li>Apple TV+</li>
+    </ul>
+  </section>
+
+  <!-- ============================================================
+       TOPIC 4 — Media: image, video, audio
+  ============================================================ -->
+  <section>
+    <h2>4. Media</h2>
+
+    <h3>Image</h3>
+    <img src="https://media.wired.com/photos/5926ffe47034dc5f91bed4e8/3:2/w_2560%2Cc_limit/google-logo.jpg" width="300" alt="Google logo" />
+
+    <h3>Video</h3>
+    <video width="400" controls muted poster="thumbnail.jpg">
+      <source src="video.mp4" type="video/mp4" />
+      Your browser does not support video.
+    </video>
+
+    <h3>Audio</h3>
+    <audio controls>
+      <source src="audio.mp3" type="audio/mpeg" />
+      Your browser does not support audio.
+    </audio>
+  </section>
+
+  <!-- ============================================================
+       TOPIC 5 — Forms (all common input types)
+  ============================================================ -->
+  <section>
+    <h2>5. Forms</h2>
+
+    <form>
+      <label for="name">Full Name:</label><br />
+      <input type="text" id="name" name="name" placeholder="Enter your name" />
+      <br /><br />
+
+      <label for="password">Password:</label><br />
+      <input type="password" id="password" name="password" />
+      <br /><br />
+
+      <label for="email">Email:</label><br />
+      <input type="email" id="email" name="email" />
+      <br /><br />
+
+      <label for="age">Age:</label><br />
+      <input type="number" id="age" name="age" min="18" max="60" />
+      <br /><br />
+
+      <label for="dob">Date of Birth:</label><br />
+      <input type="date" id="dob" name="dob" />
+      <br /><br />
+
+      <label>Gender:</label><br />
+      <input type="radio" id="male" name="gender" value="Male" />
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="Female" />
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="Other" />
+      <label for="other">Other</label>
+      <br /><br />
+
+      <label>Skills:</label><br />
+      <input type="checkbox" id="html" name="skills" value="HTML" />
+      <label for="html">HTML</label>
+      <input type="checkbox" id="css" name="skills" value="CSS" />
+      <label for="css">CSS</label>
+      <input type="checkbox" id="js" name="skills" value="JavaScript" />
+      <label for="js">JavaScript</label>
+      <br /><br />
+
+      <label for="resume">Upload Resume:</label><br />
+      <input type="file" id="resume" name="resume" />
+      <br /><br />
+
+      <label for="country">Country:</label><br />
+      <select id="country" name="country">
+        <option>India</option>
+        <option>USA</option>
+        <option>Canada</option>
+        <option>Australia</option>
+      </select>
+      <br /><br />
+
+      <button>Submit</button>
+    </form>
+  </section>
+
+</body>
+</html>

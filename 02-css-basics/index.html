@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>02 — CSS Basics</title>
+
+  <!-- ===== WAY 2: INTERNAL CSS (inside a <style> tag) ===== -->
+  <style>
+    .internal-demo { color: teal; font-weight: bold; }
+  </style>
+
+  <!-- ===== WAY 3: EXTERNAL CSS (separate file — best practice) ===== -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a class="back" href="../index.html">← Back to lessons</a>
+  <h1 class="lesson-title">02 — CSS Basics</h1>
+
+  <!-- ============================================================
+       TOPIC 1 — The 3 ways to add CSS
+  ============================================================ -->
+  <section>
+    <h2>1. Three Ways to Add CSS</h2>
+
+    <!-- WAY 1: INLINE CSS (written on the element itself) -->
+    <p style="color: crimson; font-weight: bold;">
+      WAY 1 — Inline CSS (written directly on the element).
+    </p>
+
+    <p class="internal-demo">WAY 2 — Internal CSS (in a &lt;style&gt; tag).</p>
+
+    <p class="external-demo">WAY 3 — External CSS (from style.css). ⭐ Best practice.</p>
+  </section>
+
+  <!-- ============================================================
+       TOPIC 2 — Fonts and colors
+  ============================================================ -->
+  <section>
+    <h2>2. Fonts &amp; Colors</h2>
+    <p class="big-text">Large font-size text.</p>
+    <p class="small-text">Small font-size text.</p>
+    <p class="colored-text">Custom font color.</p>
+    <p class="bg-text">Text with a background color.</p>
+    <p class="fancy-font">Different font-family (monospace).</p>
+  </section>
+
+  <!-- ============================================================
+       TOPIC 3 — Background image
+  ============================================================ -->
+  <section>
+    <h2>3. Background Image</h2>
+    <div class="hero">
+      <h3>This box has a background image with a dark overlay.</h3>
+    </div>
+  </section>
+
+</body>
+</html>

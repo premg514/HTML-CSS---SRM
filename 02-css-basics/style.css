@@ -1,0 +1,68 @@
+/* ===== 02 — CSS Basics ===== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+section h2 {
+  border-bottom: 3px solid #3b82f6;
+  padding-bottom: 6px;
+  margin-bottom: 14px;
+}
+
+/* WAY 3 — external CSS demo */
+.external-demo {
+  color: #7c3aed;
+  font-weight: bold;
+}
+
+/* ----- Fonts & colors ----- */
+.big-text     { font-size: 30px; font-weight: bold; }
+.small-text   { font-size: 12px; }
+.colored-text { color: crimson; font-weight: bold; }
+
+.bg-text {
+  background-color: #fde047;
+  color: #1f2937;
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.fancy-font {
+  font-family: "Courier New", monospace;
+  font-style: italic;
+  color: #0d9488;
+}
+
+/* ----- Background image ----- */
+.hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200&q=80");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 10px;
+}

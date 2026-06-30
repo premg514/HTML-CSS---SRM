@@ -1,0 +1,92 @@
+/* ===== Homepage menu styles ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+  min-height: 100vh;
+  padding: 30px 16px;
+}
+
+.home-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.home-header h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.home-header p {
+  color: #94a3b8;
+}
+
+/* The list of lessons */
+.lesson-list {
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Each lesson is a clickable card */
+.lesson {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 18px 20px;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.lesson:hover {
+  transform: translateY(-3px);
+  border-color: #3b82f6;
+}
+
+.num {
+  font-size: 26px;
+  font-weight: bold;
+  color: #3b82f6;
+  min-width: 40px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+}
+
+.info strong {
+  font-size: 18px;
+}
+
+.info em {
+  color: #94a3b8;
+  font-style: normal;
+  font-size: 14px;
+  margin-top: 2px;
+}
+
+.home-footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+code {
+  background: #334155;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
